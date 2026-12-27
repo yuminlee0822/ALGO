@@ -4,6 +4,7 @@
 using namespace std;
 
 /*
+    DATA STRUCTURE : Array
     KMP runs on time O(m+n)
     where n is the size of the text
     and m is the size of the pattern
@@ -17,7 +18,7 @@ vector<int> failure(string pat) { // evaluates failure function
         while(j > 0 && pat[i] != pat[j]) j = fail[j-1];
         if(pat[i] == pat[j]) fail[i] = ++j;
     }
-    
+
     return fail;
 }
 
